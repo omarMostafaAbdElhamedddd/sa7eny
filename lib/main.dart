@@ -1,4 +1,7 @@
-import 'package:material_ui/material_ui.dart';
+
+import 'package:flutter/material.dart';
+import 'package:sa7eny/auth/forgetpasword/view/sucsesresetpassword.dart';
+
 import 'auth/splash/view/splashScreen.dart';
 
 void main() {
@@ -10,11 +13,13 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      debugShowCheckedModeBanner: false,
+    
       title: 'Se7eny',
       // theme: ThemeData(
       //   colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       // ),
-      home:SplashScreen(),
+      home:Sucsesresetpassword(),
     );
   }
 }
