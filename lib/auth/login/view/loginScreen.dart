@@ -1,5 +1,6 @@
 
 import 'package:flutter/material.dart';
+import 'package:sa7eny/trips.dart';
 
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
@@ -18,10 +19,9 @@ class LoginScreen extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
                   Center(
-                    child: Icon(
-                      Icons.alarm,
-                      color: Color(0xFF0756B9),
-                      size: 45,
+                    child: Image.asset(
+                      'assets/images/logoforme.jpeg',
+                      height: 100,
                     ),
                   ),
 
@@ -64,7 +64,9 @@ class LoginScreen extends StatelessWidget {
                         padding: EdgeInsets.all(12),
                         child: Text(
                           'EG +20',
-                          style: TextStyle(fontWeight: FontWeight.bold),
+                          style: TextStyle(
+                            fontWeight: FontWeight.bold,
+                          ),
                         ),
                       ),
                       border: OutlineInputBorder(
@@ -87,7 +89,9 @@ class LoginScreen extends StatelessWidget {
                     decoration: InputDecoration(
                       hintText: 'أدخل كلمة المرور',
                       prefixIcon: const Icon(Icons.lock_outline),
-                      suffixIcon: const Icon(Icons.visibility_outlined),
+                      suffixIcon: const Icon(
+                        Icons.visibility_outlined,
+                      ),
                       border: OutlineInputBorder(
                         borderRadius: BorderRadius.circular(10),
                       ),
@@ -113,7 +117,16 @@ class LoginScreen extends StatelessWidget {
                     width: double.infinity,
                     height: 55,
                     child: ElevatedButton(
-                      onPressed: () {},
+                      onPressed: () {
+                        Navigator.pushReplacement(
+                          context,
+                          MaterialPageRoute(
+                            builder: (context) {
+                              return const TripsScreen();
+                            },
+                          ),
+                        );
+                      },
                       style: ElevatedButton.styleFrom(
                         backgroundColor: const Color(0xFF0876D1),
                         shape: RoundedRectangleBorder(
@@ -162,4 +175,3 @@ class LoginScreen extends StatelessWidget {
     );
   }
 }
-

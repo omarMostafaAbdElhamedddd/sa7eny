@@ -15,7 +15,7 @@ class _SplashScreenState extends State<SplashScreen> {
   void initState() {
     super.initState();
 
-    Future.delayed(const Duration(seconds: 5), () {
+    Future.delayed(const Duration(seconds: 10), () {
       if (!mounted) return;
 
       Navigator.pushReplacement(
@@ -50,18 +50,15 @@ class _SplashScreenState extends State<SplashScreen> {
           children: [
             Spacer(),
 
-            Container(
-              padding: const EdgeInsets.all(18),
-              decoration: BoxDecoration(
-                color: Colors.white,
-                borderRadius: BorderRadius.circular(25),
-              ),
-              child: const Icon(
-                Icons.alarm,
-                color: Color(0xFF0756B9),
-                size: 65,
-              ),
-            ),
+  Center(
+                    child: ClipRRect(
+                      borderRadius: BorderRadius.circular(14),
+                      child: Image.asset(
+                        'assets/images/logoforme.jpeg',
+                        height: 100,
+                      ),
+                    ),
+                  ),
 
             const SizedBox(height: 30),
 

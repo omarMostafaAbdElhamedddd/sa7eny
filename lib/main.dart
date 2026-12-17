@@ -13,13 +13,16 @@ class MyApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
+      theme: ThemeData(
+    fontFamily: 'Cairo',
+  ),
       debugShowCheckedModeBanner: false,
     
       title: 'Se7eny',
       // theme: ThemeData(
       //   colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       // ),
-      home:Sucsesresetpassword(),
+      home:SplashScreen(),
     );
   }
 }
