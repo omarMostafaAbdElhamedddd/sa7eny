@@ -193,37 +193,6 @@ class TripsScreen extends StatelessWidget {
           ),
         ),
 
-        bottomNavigationBar: BottomNavigationBar(
-          currentIndex: 1,
-          selectedItemColor: const Color(0xFF0756B9),
-          unselectedItemColor: Colors.blueGrey.shade300,
-          backgroundColor: Colors.white,
-          type: BottomNavigationBarType.fixed,
-          onTap: (index) {
-            if (index == 2) {
-              Navigator.pushReplacement(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const SettingsScreen(),
-                ),
-              );
-            }
-          },
-          items: const [
-            BottomNavigationBarItem(
-              icon: Icon(Icons.home),
-              label: 'الرئسيه',
-            ),
-            BottomNavigationBarItem(
-              icon: Icon(Icons.history),
-              label: 'رحلاتي',
-            ),
-            BottomNavigationBarItem(
-                icon: Icon(Icons.settings_outlined),
-                label: 'الإعدادات'
-            ),
-          ],
-        ),
       ),
     );
   }

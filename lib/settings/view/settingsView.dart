@@ -1,7 +1,6 @@
 
 import 'package:flutter/material.dart';
 
-import '../../trips/view/tripsView.dart';
 
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
@@ -193,42 +192,11 @@ class SettingsScreen extends StatelessWidget {
           ),
         ),
 
-        // BOTTOM NAVIGATION
-        bottomNavigationBar: BottomNavigationBar(
-          currentIndex: 1,
-          selectedItemColor: const Color(0xFF0756B9),
-          unselectedItemColor: Colors.blueGrey,
-          backgroundColor: Colors.white,
-          type: BottomNavigationBarType.fixed,
-
-          onTap: (index) {
-            if (index == 0) {
-              Navigator.pushReplacement(
-                context,
-                MaterialPageRoute(
-                  builder: (context) => const TripsScreen(),
-                ),
-              );
-            }
-          },
-
-          items: const [
-            BottomNavigationBarItem(
-              icon: Icon(Icons.history),
-              label: 'Trips',
-            ),
-            BottomNavigationBarItem(
-              icon: Icon(Icons.settings_outlined),
-              label: 'Settings',
-            ),
-          ],
-        ),
       ),
     );
   }
 }
 
-// SETTINGS TITLE
 
 class SettingsTitle extends StatelessWidget {
   final String title;
