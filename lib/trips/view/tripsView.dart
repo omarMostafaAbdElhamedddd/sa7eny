@@ -1,6 +1,5 @@
-
 import 'package:flutter/material.dart';
-import 'settings.dart';
+import '../../settings/view/settingsView.dart';
 
 class TripsScreen extends StatelessWidget {
   const TripsScreen({super.key});
@@ -20,7 +19,7 @@ class TripsScreen extends StatelessWidget {
 
                   mainAxisAlignment: MainAxisAlignment.spaceBetween,
                   children: const [
-                     Text(
+                    Text(
                       'سجل الرحلات',
                       style: TextStyle(
                         fontSize: 22,
@@ -123,7 +122,7 @@ class TripsScreen extends StatelessWidget {
                 child: ListView(
                   padding: const EdgeInsets.symmetric(horizontal: 18),
                   children: const [
-                                TripCard(
+                    TripCard(
                       title: 'مول العرب - المهندسين',
                       date: '12 مايو، 2025',
                       distance: '25 كم',
@@ -211,7 +210,7 @@ class TripsScreen extends StatelessWidget {
             }
           },
           items: const [
-             BottomNavigationBarItem(
+            BottomNavigationBarItem(
               icon: Icon(Icons.home),
               label: 'الرئسيه',
             ),
@@ -220,8 +219,8 @@ class TripsScreen extends StatelessWidget {
               label: 'رحلاتي',
             ),
             BottomNavigationBarItem(
-              icon: Icon(Icons.settings_outlined),
-              label: 'الإعدادات'
+                icon: Icon(Icons.settings_outlined),
+                label: 'الإعدادات'
             ),
           ],
         ),

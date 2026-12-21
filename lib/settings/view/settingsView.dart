@@ -1,6 +1,7 @@
 
 import 'package:flutter/material.dart';
-import 'trips.dart';
+
+import '../../trips/view/tripsView.dart';
 
 class SettingsScreen extends StatelessWidget {
   const SettingsScreen({super.key});
@@ -152,7 +153,7 @@ class SettingsScreen extends StatelessWidget {
                     onPressed: () {
                       Navigator.popUntil(
                         context,
-                        (route) => route.isFirst,
+                            (route) => route.isFirst,
                       );
                     },
                     icon: const Icon(

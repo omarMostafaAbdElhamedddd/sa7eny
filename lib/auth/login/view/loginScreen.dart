@@ -1,6 +1,6 @@
-
 import 'package:flutter/material.dart';
-import 'package:sa7eny/trips.dart';
+import '../../../root/view/rootView.dart';
+
 
 class LoginScreen extends StatelessWidget {
   const LoginScreen({super.key});
@@ -122,7 +122,7 @@ class LoginScreen extends StatelessWidget {
                           context,
                           MaterialPageRoute(
                             builder: (context) {
-                              return const TripsScreen();
+                              return const RootView();
                             },
                           ),
                         );

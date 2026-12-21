@@ -1,7 +1,5 @@
 
 import 'package:flutter/material.dart';
-import 'package:sa7eny/auth/forgetpasword/view/sucsesresetpassword.dart';
-
 import 'auth/splash/view/splashScreen.dart';
 
 void main() {
@@ -14,10 +12,9 @@ class MyApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       theme: ThemeData(
-    fontFamily: 'Cairo',
-  ),
+      fontFamily: 'Cairo',
+    ),
       debugShowCheckedModeBanner: false,
-    
       title: 'Se7eny',
       // theme: ThemeData(
       //   colorScheme: .fromSeed(seedColor: Colors.deepPurple),
