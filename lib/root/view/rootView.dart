@@ -15,7 +15,7 @@ class _RootViewState extends State<RootView> {
   int currentIndex = 0;
 
   List<Widget> pages = [
-    Text("Home screen"), //0
+
     TripsScreen(),   // 1
     SettingsScreen(), //2
   ];
