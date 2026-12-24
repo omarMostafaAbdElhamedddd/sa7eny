@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "696899828784",
+    "project_id": "sa7eny-d02e6",
+    "storage_bucket": "sa7eny-d02e6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:696899828784:android:f5ff2537280782ba80c1f5",
+        "android_client_info": {
+          "package_name": "com.example.sa7eny"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "696899828784-38ps7dlnr2iep8levp6iecrq7h0ljr0u.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBRIgawjdH6O5yubNTb7lLL1wO2MM946jc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "696899828784-38ps7dlnr2iep8levp6iecrq7h0ljr0u.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

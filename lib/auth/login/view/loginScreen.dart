@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
+import '../../../helper/constManager.dart';
+import '../../../helper/widgets/mainButton.dart';
 import '../../../root/view/rootView.dart';
+import '../../register/view/registerScreen.dart';
 
 
 class LoginScreen extends StatelessWidget {
@@ -113,59 +116,44 @@ class LoginScreen extends StatelessWidget {
 
                   const SizedBox(height: 25),
 
-                  SizedBox(
-                    width: double.infinity,
-                    height: 55,
-                    child: ElevatedButton(
-                      onPressed: () {
-                        Navigator.pushReplacement(
-                          context,
-                          MaterialPageRoute(
-                            builder: (context) {
-                              return const RootView();
-                            },
-                          ),
-                        );
-                      },
-                      style: ElevatedButton.styleFrom(
-                        backgroundColor: const Color(0xFF0876D1),
-                        shape: RoundedRectangleBorder(
-                          borderRadius: BorderRadius.circular(15),
-                        ),
-                      ),
-                      child: const Text(
-                        'تسجيل الدخول',
-                        style: TextStyle(
-                          color: Colors.white,
-                          fontSize: 17,
-                          fontWeight: FontWeight.bold,
-                        ),
-                      ),
-                    ),
+                  MainButton(
+                    text: "تسجيل دخول",
+                    onPressed: (){
+                      Navigator.push(context, PageRouteBuilder(pageBuilder: (context,a,s){
+                        return RootView();
+                      }));
+                    },
                   ),
-
                   const SizedBox(height: 30),
 
-                  Center(
-                    child: RichText(
-                      text: const TextSpan(
+
+                  Row(
+                    mainAxisAlignment: MainAxisAlignment.center,
+                    children: [
+                      Text(
+                          'ليس لديك حساب؟ ',
                         style: TextStyle(
-                          color: Colors.grey,
-                          fontSize: 13,
+                          fontSize: 12
                         ),
-                        children: [
-                          TextSpan(text: 'ليس لديك حساب؟ '),
-                          TextSpan(
-                            text: 'إنشاء حساب جديد',
-                            style: TextStyle(
-                              color: Color(0xFF0876D1),
-                              fontWeight: FontWeight.bold,
-                            ),
-                          ),
-                        ],
                       ),
-                    ),
+                      InkWell(
+                       onTap: (){
+                         Navigator.push(context,PageRouteBuilder(pageBuilder: (context,a,c){
+                           return RegisterScreen();
+                         }));
+                       },
+                        child: Text(
+                            'إنشاء حساب جديد',
+                          style: TextStyle(
+                              fontSize: 14,
+                            fontWeight: FontWeight.bold,
+                            color: Constmanager.primaryColor
+                          ),
+                        ),
+                      ),
+                    ],
                   ),
+
                 ],
               ),
             ),

@@ -1,4 +1,4 @@
-package com.example.sa7eny
+package com.sa7eny.app
 
 import io.flutter.embedding.android.FlutterActivity
 

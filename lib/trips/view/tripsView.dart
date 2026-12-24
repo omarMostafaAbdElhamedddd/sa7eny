@@ -1,3 +1,4 @@
+import 'package:dotted_border/dotted_border.dart';
 import 'package:flutter/material.dart';
 import '../../settings/view/settingsView.dart';
 
@@ -121,7 +122,9 @@ class TripsScreen extends StatelessWidget {
               Expanded(
                 child: ListView(
                   padding: const EdgeInsets.symmetric(horizontal: 18),
-                  children: const [
+                  children:  [
+
+
                     TripCard(
                       title: 'مول العرب - المهندسين',
                       date: '12 مايو، 2025',
