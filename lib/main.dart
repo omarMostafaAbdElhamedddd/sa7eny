@@ -1,4 +1,11 @@
-import 'package:material_ui/material_ui.dart';
+import 'package:flutter/material.dart';
+import 'package:sa7eny/auth/ChooseDirection1/ChooseDirection1.dart';
+import 'package:sa7eny/auth/ChooseDirection2/ChooseDirection2.dart';
+import 'package:sa7eny/auth/ForgetPassword/View/ForgetPasswordScreen.dart';
+import 'package:sa7eny/auth/HomeScreen/View/HomeScreen.dart';
+import 'package:sa7eny/auth/Register/View/RegisterScreen.dart';
+import 'package:sa7eny/auth/ResetPassword/View/ResetPasswordScreen.dart';
+import 'package:sa7eny/auth/login/view/loginScreen.dart';
 import 'auth/splash/view/splashScreen.dart';
 
 void main() {
@@ -14,7 +21,7 @@ class MyApp extends StatelessWidget {
       // theme: ThemeData(
       //   colorScheme: .fromSeed(seedColor: Colors.deepPurple),
       // ),
-      home:SplashScreen(),
+      home:ChooseDirection1(),
     );
   }
 }
