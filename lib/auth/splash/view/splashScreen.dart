@@ -1,4 +1,5 @@
 
+import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:sa7eny/auth/login/view/loginScreen.dart';
 
@@ -15,18 +16,18 @@ class _SplashScreenState extends State<SplashScreen> {
   void initState() {
     super.initState();
 
-    Future.delayed(const Duration(seconds: 10), () {
-      if (!mounted) return;
-
-      Navigator.pushReplacement(
-        context,
-        PageRouteBuilder(
-          pageBuilder: (context, a, s) {
-            return LoginScreen();
-          },
-        ),
-      );
-    });
+    // Future.delayed(const Duration(seconds: 10), () {
+    //   if (!mounted) return;
+    //
+    //   Navigator.pushReplacement(
+    //     context,
+    //     PageRouteBuilder(
+    //       pageBuilder: (context, a, s) {
+    //         return LoginScreen();
+    //       },
+    //     ),
+    //   );
+    // });
   }
 
   @override
@@ -50,7 +51,7 @@ class _SplashScreenState extends State<SplashScreen> {
           children: [
             Spacer(),
 
-  Center(
+          Center(
                     child: ClipRRect(
                       borderRadius: BorderRadius.circular(14),
                       child: Image.asset(
@@ -74,11 +75,17 @@ class _SplashScreenState extends State<SplashScreen> {
             const SizedBox(height: 15),
 
             const Text(
-              'نام واحنا هنصحيك \n قبل ما توصل',
+              'نام واحنا هنصحيك\nقبل ما توصل',
+              textAlign: TextAlign.center,
               style: TextStyle(
                 color: Colors.white70,
                 fontSize: 18,
               ),
+            ),
+           SizedBox(height: 24,),
+            CupertinoActivityIndicator(
+              color: Colors.white,
+              radius: 16,
             ),
 
             Spacer(),
@@ -103,7 +110,11 @@ class _SplashScreenState extends State<SplashScreen> {
                   color: Colors.white,
                   borderRadius: BorderRadius.circular(25),
                 ),
-                child: Text("ابدا الان"),
+                child: Text("ابدا الان",style: TextStyle(
+                  fontSize: 12,
+                  fontWeight: FontWeight.bold
+
+                ),),
               ),
             ),
 

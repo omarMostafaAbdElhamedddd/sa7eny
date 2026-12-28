@@ -11,7 +11,7 @@ class LoginScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Scaffold(
-      backgroundColor: Colors.white,
+      backgroundColor: Constmanager.backgroundColor,
       body: SafeArea(
         child: SingleChildScrollView(
           child: Padding(
@@ -23,8 +23,8 @@ class LoginScreen extends StatelessWidget {
                 children: [
                   Center(
                     child: Image.asset(
-                      'assets/images/logoforme.jpeg',
-                      height: 100,
+                      'assets/images/logo.png',
+                      height: 120,
                     ),
                   ),
 
@@ -33,7 +33,7 @@ class LoginScreen extends StatelessWidget {
                   const Text(
                     'أهلاً بعودتك!',
                     style: TextStyle(
-                      fontSize: 27,
+                      fontSize: 20,
                       fontWeight: FontWeight.bold,
                       color: Colors.black,
                     ),
