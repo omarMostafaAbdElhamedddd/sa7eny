@@ -30,22 +30,26 @@ class LoginScreen extends StatelessWidget {
 
                   const SizedBox(height: 45),
 
-                  const Text(
-                    'أهلاً بعودتك!',
-                    style: TextStyle(
-                      fontSize: 20,
-                      fontWeight: FontWeight.bold,
-                      color: Colors.black,
+                  Center(
+                    child: const Text(
+                      'أهلاً بعودتك!',
+                      style: TextStyle(
+                        fontSize: 20,
+                        fontWeight: FontWeight.bold,
+                        color: Colors.black,
+                      ),
                     ),
                   ),
 
                   const SizedBox(height: 10),
 
-                  const Text(
-                    'سجل دخولك علشان نساعدك توصل بأمان',
-                    style: TextStyle(
-                      fontSize: 14,
-                      color: Colors.grey,
+                  Center(
+                    child: const Text(
+                      'سجل دخولك علشان نساعدك توصل بأمان',
+                      style: TextStyle(
+                        fontSize: 14,
+                        color: Colors.grey,
+                      ),
                     ),
                   ),
 

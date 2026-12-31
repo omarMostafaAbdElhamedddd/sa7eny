@@ -70,7 +70,45 @@ class HomeScreen extends StatelessWidget {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.start,
                           children: [
-                            Container(
+
+                            Row(
+                              children: [
+                                Column(
+                                  children: [
+                                    const SizedBox(height: 12),
+                                    const Text(
+                                      'نام براحتك،',
+                                      style: TextStyle(
+                                        fontSize: 22,
+                                        fontWeight: FontWeight.bold,
+                                        color: Colors.white,
+                                      ),
+                                    ),
+                                    const Text(
+                                     "وهنصحيك لما توصل",
+                                      style: TextStyle(
+                                        fontSize: 22,
+                                        fontWeight: FontWeight.bold,
+                                        color: Colors.orange,
+                                      ),
+                                    ),
+                                    const SizedBox(height: 6),
+                                    const Text(
+                                      'حدد وجهتك وإحنا هننبهك قبل ما توصل',
+                                      style: TextStyle(
+                                        fontSize: 12,
+                                        color: Colors.white70,
+                                      ),
+                                    ),
+                                    const SizedBox(height: 14),
+                                  ],
+                                ),
+                              Image.asset('assets/images/someone.jpeg',height: 100,)
+                              ],
+                            ),
+                                             Row(
+                              children: [
+                                                            Container(
                               padding: const EdgeInsets.symmetric(
                                 horizontal: 10,
                                 vertical: 4,
@@ -98,60 +136,23 @@ class HomeScreen extends StatelessWidget {
                                 ],
                               ),
                             ),
-                            const SizedBox(height: 12),
-                            const Text(
-                              'نام براحتك،',
-                              style: TextStyle(
-                                fontSize: 22,
-                                fontWeight: FontWeight.bold,
-                                color: Colors.white,
-                              ),
+                            Spacer(),
+                                ElevatedButton.icon(
+                                  onPressed: () {},
+                                  icon: const Icon(Icons.location_on_outlined),
+                                  label: const Text('حدد وجهتك'),
+                                  style: ElevatedButton.styleFrom(
+                                    backgroundColor: Colors.white,
+                                    foregroundColor: Colors.blue.shade800,
+                                  ),
+                                ),
+                              ],
                             ),
-                            const Text(
-                              'وصحّيني لما أوصل',
-                              style: TextStyle(
-                                fontSize: 22,
-                                fontWeight: FontWeight.bold,
-                                color: Colors.orange,
-                              ),
-                            ),
-                            const SizedBox(height: 6),
-                            const Text(
-                              'حدد وجهتك وإحنا هننبهك قبل ما توصل',
-                              style: TextStyle(
-                                fontSize: 12,
-                                color: Colors.white70,
-                              ),
-                            ),
-                            const SizedBox(height: 14),
-                            ElevatedButton.icon(
-                              onPressed: () {},
-                              icon: const Icon(Icons.location_on_outlined),
-                              label: const Text('حدد وجهتك'),
-                              style: ElevatedButton.styleFrom(
-                                backgroundColor: Colors.white,
-                                foregroundColor: Colors.blue.shade800,
-                              ),
-                            ),
+           
                           ],
                         ),
                       ),
-                      const SizedBox(width: 14),
 
-                      // Left-side alarm icon box (second in RTL)
-                      Container(
-                        width: 64,
-                        height: 64,
-                        decoration: BoxDecoration(
-                          color: Colors.white,
-                          borderRadius: BorderRadius.circular(18),
-                        ),
-                        child: const Icon(
-                          Icons.alarm_on_outlined,
-                          size: 36,
-                          color: Colors.blue,
-                        ),
-                      ),
                     ],
                   ),
                 ),
