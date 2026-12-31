@@ -74,12 +74,13 @@ class HomeScreen extends StatelessWidget {
                             Row(
                               children: [
                                 Column(
+                                  crossAxisAlignment: CrossAxisAlignment.start,
                                   children: [
                                     const SizedBox(height: 12),
                                     const Text(
                                       'نام براحتك،',
                                       style: TextStyle(
-                                        fontSize: 22,
+                                        fontSize: 16,
                                         fontWeight: FontWeight.bold,
                                         color: Colors.white,
                                       ),
@@ -103,7 +104,11 @@ class HomeScreen extends StatelessWidget {
                                     const SizedBox(height: 14),
                                   ],
                                 ),
-                              Image.asset('assets/images/someone.jpeg',height: 100,)
+                             Spacer(),
+                              ClipRRect(
+                                borderRadius: BorderRadius.circular(16),
+                                
+                                child: Image.asset('assets/images/someone.jpeg',height: 80,))
                               ],
                             ),
                                              Row(
@@ -214,7 +219,7 @@ class HomeScreen extends StatelessWidget {
                         ],
                       ),
                       const Spacer(),
-                      const Icon(Icons.chevron_left, color: Colors.grey),
+                      const Icon(Icons.arrow_forward_ios, color: Colors.grey, size: 16,),
                     ],
                   ),
                 ),
@@ -257,7 +262,7 @@ class HomeScreen extends StatelessWidget {
                         ],
                       ),
                       const Spacer(),
-                      const Icon(Icons.chevron_left, color: Colors.grey),
+                      const Icon(Icons.arrow_forward_ios, color: Colors.grey, size: 16,),
                     ],
                   ),
                 ),
